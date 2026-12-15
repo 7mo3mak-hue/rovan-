@@ -1,28 +1,30 @@
 {
-  "id": "./",
-  "name": "82 and 77",
-  "short_name": "82 and 77",
-  "description": "A little collection of memories and celebrations",
-  "lang": "en",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#fff0f5",
-  "theme_color": "#fff0f5",
-  "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ],
-  "prefer_related_applications": false
+ "id": "./",
+ "name": "ROVAN \u2014 82 and 77",
+ "short_name": "ROVAN",
+ "description": "A little collection of memories and celebrations",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fff0f5",
+ "theme_color": "#fff0f5",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "categories": [
+  "lifestyle"
+ ],
+ "prefer_related_applications": false
 }
